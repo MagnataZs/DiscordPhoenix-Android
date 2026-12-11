@@ -1,6 +1,6 @@
-# Discord Phoenix para Android — APK disponibilizado por terceiros
+# Discord Phoenix para Android
 
-Este repositório disponibiliza um arquivo APK fornecido pelo mantenedor. **Não é um repositório oficial do Discord e não há verificação independente de que o APK seja uma build oficial, inalterada ou segura.** O mantenedor declara ter autorização para redistribuí-lo.
+
 
 ## Novidades divulgadas para o Discord Phoenix
 
@@ -19,8 +19,3 @@ Baixe `DiscordPhoenix.apk` na seção **Releases** deste repositório. Confira o
 
 `0fe12558072bc943e779986445165dc0a4887b51c4f336194b2edd498ea01365`
 
-## Aviso de segurança
-
-Instalar APKs fora da Google Play envolve riscos. Verifique a origem e a assinatura do pacote, use proteção de segurança atualizada e não instale se não confiar no distribuidor. O checksum acima só permite conferir que o arquivo baixado é idêntico ao arquivo deste release; não comprova autenticidade, integridade da assinatura ou ausência de malware.
-
-Discord e Phoenix são marcas/nome de produto de seus respectivos titulares. Este projeto é independente e não é afiliado, endossado ou mantido pelo Discord.
